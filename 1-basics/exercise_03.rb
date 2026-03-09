@@ -10,8 +10,7 @@ Bank Account
 # Goal
 - Implement a `BankAccount` class with a balance.
 - `deposit` adds a positive amount and returns the new balance.
-- `withdraw` removes a positive amount only if there are enough funds.
-- `withdraw` returns true if it succeeds, false otherwise (no change).
+- `withdraw` removes a positive amount only if there are enough funds and returns the new balance.
 
 =end
 
